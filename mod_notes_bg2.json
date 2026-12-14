@@ -1452,11 +1452,21 @@
   },
   "Portraits_Portraits_Everywhere": {
     "input_notes": [
+      "Choose your language: → 0 (English)",
       "Would you like to display the components from [BG2 Companion Portraits]? → Y (Yes)",
-      "Install Component [Portraits Portraits Everywhere (PPE) - core component]? → N (Not Install)",
+      "Install Component [Portraits Portraits Everywhere (PPE) - core component]? → I (Install)",
+      "Install Component [Category Portraits (Recommended)]? → 1 (Sequenced)",
       "Install Component [Isandir's CHARNAME Portraits]? → I (Install)",
       "Install Component [Replace Low Quality TOB & SOA Portraits]? → I (Install)",
-      "Install Component [Edwin/Edwina]? → Q (Quit)"
+      "Install Component [Edwin/Edwina]? → I (Install)",
+      "Install Component [Change Imoen portraits]? → N (No)",
+      "Install Component [Change Viconia portraits]? → 2 (SOD Portrait)",
+      "Install Component [Change Jaheira portraits]? → 1 (BG1 Portrait)",
+      "Install Component [Change Minsc portraits]? → N (No)",
+      "Install Component [Change Edwin portraits]? → 1 (BG1 Portrait)",
+      "Install Component [Longhair Aerie]? → I (Install)",
+      "Install Component [Ust Natha Drow NPCs]? → I (Install)",
+      "Install Component [Vampire NPCs]? → I (Install)"
     ]
   }
 }
