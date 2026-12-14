@@ -893,21 +893,6 @@
       "Install Component [Artisan's Kitpack: Adjust kit THAC0 progression to match tweaked THAC0 tables]? [I]nstall, [N]ot Install, [Q]uit → Q (Quit)"
     ]
   },
-  "HPS_Portraits_Project": {
-    "input_notes": [
-      "Would you like to display the readme? [Y]es, [N]o → N (No)",
-      "Would you like to display the components from [Add missing Portraits to Base Game Npcs]? [Y]es, [N]o → Y (Yes)",
-      "Would you like to display the components from [Add missing Portraits to Mods' Npcs]? [Y]es, [N]o → Y (Yes)",
-      "Install Component [Add missing Portraits to Base Game Unique NPCs]? [I]nstall, or [N]ot Install or [Q]uit → I (Install)",
-      "Install Component [Add missing Portraits to Minor and Common NPCs]? [I]nstall, or [N]ot Install or [Q]uit → I (Install)",
-      "Install Component [Add missing Portraits to Monsters and other Special NPCs]? [I]nstall, or [N]ot Install or [Q]uit → I (Install)",
-      "Install Component [Add new Portraits to Throne of Bhaal NPCs]? [I]nstall, or [N]ot Install or [Q]uit → I (Install)",
-      "Install Component [De-clone area's common NPCs and add unique portraits to them]? [I]nstall, or [N]ot Install or [Q]uit → N (Not Install)",
-      "Install Component [Add new portraits to original party NPCs]? [I]nstall, or [N]ot Install or [Q]uit → I (Install)",
-      "Install Component [Add drow portraits to original party NPCs]? [I]nstall, or [N]ot Install or [Q]uit → N (Not Install)",
-      "Install Component [Detect and add missing portraits to all mod's NPCs automatically (No => manual mod selection)]? [N]o, [Q]uit or choose one: [1] Add for all mods, replace original mod NPC and Party NPC portraits, [2] Add for all mods, replace Party NPC portraits only, [3] Add for all mods, replace original mod NPC portraits only, [4] Add for all mods, do not replace any existing portraits → 4 (Add for all mods, do not replace any existing portraits)"
-    ]
-  },
   "Portraits_Portraits_Everywhere": {
     "input_notes": [
       "Would you like to display the components from [BG2 Companion Portraits]? [Y]es, [N]o → Y (Yes)",
