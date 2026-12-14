@@ -417,7 +417,7 @@
       "version": "?",
       "latest_update": "31-05-2026"
     },
-    "IHateUndead": {
+    "I_Hate_Undead": {
       "setup_file": "Setup-IHateUndead.exe",
       "inputs": [
         "0",
@@ -441,7 +441,7 @@
       "version": "3.8.3",
       "latest_update": "01-10-2023"
     },
-    "Might_And_Guile": {
+    "Might_and_Guile": {
       "setup_file": "setup-might_and_guile.exe",
       "inputs": [
         "0",
@@ -478,7 +478,7 @@
       "version": "5.8.9",
       "latest_update": "21-02-2025"
     },
-    "Morpheus562_Kitpack": {
+    "Morpheus562s_Kitpack": {
       "setup_file": "setup-morpheus562-s-kitpack.exe",
       "inputs": [
         "0",
@@ -625,7 +625,7 @@
       "version": "?",
       "latest_update": "31-05-2026"
     },
-    "Tome_And_Blood": {
+    "Tome_and_Blood": {
       "setup_file": "setup-TomeAndBlood.exe",
       "inputs": ["0", "A", "N", "N", "I", "N", "N", "N", "N", "N", "I", "Q"],
       "description": "Tome And Blood Kits",
@@ -849,7 +849,7 @@
       "version": "18",
       "latest_update": "22-08-2025"
     },
-    "ATweaks": {
+    "aTweaks": {
       "setup_file": "setup-atweaks.exe",
       "inputs": [
         "0",
@@ -1060,19 +1060,19 @@
     "Warlock",
     "Bardic_Wonders",
     "Shadow_Magic",
-    "IHateUndead",
-    "Might_And_Guile",
-    "Morpheus562_Kitpack",
+    "I_Hate_Undead",
+    "Might_and_Guile",
+    "Morpheus562s_Kitpack",
     "Expanded_Classes",
     "Artisans_Kitpack_Kits",
     "Artisans_Kitpack_NPC",
-    "Tome_And_Blood",
+    "Tome_and_Blood",
     "Rogue_Rebalancing",
     "Improved_Shamanic_Dance",
 
     "House_Rules",
     "Tweaks_Anthology",
-    "ATweaks",
+    "aTweaks",
     "Sword_Coast_Stratagems",
     "EET_Tweaks",
     "Artisans_Kitpack_Tweaks",

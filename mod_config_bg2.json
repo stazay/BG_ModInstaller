@@ -711,7 +711,7 @@
       "version": "?",
       "latest_update": "07-05-2026"
     },
-    "Willowisp": {
+    "Will_Of_The_Wisps": {
       "setup_file": "Setup-willowisp.exe",
       "inputs": ["0", "N", "A", "I", "I", "N", "I", "I", "N"],
       "description": "Will Of The Wisps Kit + NPC",
@@ -774,7 +774,7 @@
       "version": "5.0",
       "latest_update": "22-03-2024"
     },
-    "Geomantic": {
+    "Geomantic_Sorcerer": {
       "setup_file": "setup-druidsor.exe",
       "inputs": ["0", "N", "I"],
       "description": "Geomantic Sorcerer Kit",
@@ -792,7 +792,7 @@
       "version": "1.4",
       "latest_update": "24-02-2019"
     },
-    "Storm_Caller": {
+    "Stormcaller": {
       "setup_file": "Setup-StormCaller.exe",
       "inputs": ["N", "I"],
       "description": "Storm Caller Kit",
@@ -1118,7 +1118,7 @@
       "version": "4.6",
       "latest_update": "07-12-2024"
     },
-    "House_Rule_Tweaks": {
+    "House_Rules": {
       "setup_file": "Setup-HouseTweaks.exe",
       "inputs": [
         "A",
@@ -1703,7 +1703,7 @@
     "Yvette_Romance",
     "Sirene",
     "Pai_Na",
-    "Willowisp",
+    "Will_Of_The_Wisps",
     "Beyond_the_Law",
     "BG2_Autumns_Twilight",
     "BG2_Banter_Packs",
@@ -1711,9 +1711,9 @@
     "Mazzy_Friendship",
     "Yoshimo_Friendship",
 
-    "Geomantic",
+    "Geomantic_Sorcerer",
     "Spiritwalker",
-    "Storm_Caller",
+    "Stormcaller",
     "Warlock",
     "I_Hate_Undead",
     "Bardic_Wonders",
@@ -1728,7 +1728,7 @@
     "Monk_Overhaul",
     "Improved_Shamanic_Dance",
 
-    "House_Rule_Tweaks",
+    "House_Rules",
     "Tweaks_Anthology",
     "aTweaks",
     "Sword_Coast_Stratagems",

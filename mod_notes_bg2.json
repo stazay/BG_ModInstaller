@@ -606,7 +606,7 @@
   "Pai_Na": {
     "input_notes": ["Install Component [Pai'Na NPC for BG2:EE]? → I (Install)"]
   },
-  "Willowisp": {
+  "Will_Of_The_Wisps": {
     "input_notes": [
       "Choose your language: → 0 (English)",
       "Would you like to display the readme? → N (No)",
@@ -672,7 +672,7 @@
       "Install Component [Yoshimo Friendship Mod for BGII: SoA]? → I (Install)"
     ]
   },
-  "Geomantic": {
+  "Geomantic_Sorcerer": {
     "input_notes": [
       "Choose your language: → 0 (English)",
       "Would you like to display the readme? → N (No)",
@@ -686,7 +686,7 @@
       "Install Component [Spiritwalker Shaman Kit]? → I (Install)"
     ]
   },
-  "Storm_Caller": {
+  "Stormcaller": {
     "input_notes": [
       "Would you like to display the readme? → N (No)",
       "Install Component [Storm Caller Shaman Kit]? → I (Install)"
@@ -974,7 +974,7 @@
       "Install Component [Shaman-specific items]? → I (Install)"
     ]
   },
-  "House_Rule_Tweaks": {
+  "House_Rules": {
     "input_notes": [
       "What should be done with all components that are NOT YET installed? → A (Ask about each one)",
       "Install Component [House Tweaks: Expanded Racial Enemies]? → N (Not Install)",

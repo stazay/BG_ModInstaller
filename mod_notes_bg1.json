@@ -340,7 +340,7 @@
       "Install Component [Shadow Magic: Shadow Monk monk kit]? [I]nstall, [N]ot Install, [Q]uit → I (Install)"
     ]
   },
-  "IHateUndead": {
+  "I_Hate_Undead": {
     "input_notes": [
       "Choose your language: [0] English, [1] Francais, [2] Russkiy → 0 (English)",
       "Would you like to display the readme? [Y]es, [N]o → N (No)",
@@ -358,7 +358,7 @@
       "Install Component [Imprisoned Soul (Sorcerer Kit)]? [I]nstall, [N]ot Install, [Q]uit → I (Install)"
     ]
   },
-  "Might_And_Guile": {
+  "Might_and_Guile": {
     "input_notes": [
       "Choose your language: [0] English, [1] French → 0 (English)",
       "What should be done with all components that are NOT YET installed? [I]nstall them, [S]kip them, [A]sk about each one → A (Ask about each one)",
@@ -389,7 +389,7 @@
       "Install Component [Revised Beastmaster]? [I]nstall, [N]ot Install, [Q]uit → Q (Quit)"
     ]
   },
-  "Morpheus562_Kitpack": {
+  "Morpheus562s_Kitpack": {
     "input_notes": [
       "Choose your language: [0] English, [1] Russian, [2] Chinese (by Cat) → 0 (English)",
       "Would you like to display the readme? [Y]es, [N]o → N (No)",
@@ -524,7 +524,7 @@
       "Install Component [Bardic Wonders: Give Garrick the Troubadour Kit]? [I]nstall, [N]ot Install, [Q]uit → I (Install)"
     ]
   },
-  "Tome_And_Blood": {
+  "Tome_and_Blood": {
     "input_notes": [
       "Choose your language: → 0 (English)",
       "What should be done with all components that are NOT YET installed? [I]nstall them, [S]kip them, [A]sk about each one → A (Ask about each one)",
@@ -749,7 +749,7 @@
       "Install Component [Make Khalid a Fighter-Mage]? [I]nstall, [N]ot Install, [Q]uit → Q (Quit)"
     ]
   },
-  "ATweaks": {
+  "aTweaks": {
     "input_notes": [
       "Choose your language: [0] English, [1] Francais, [2] Espanol, [3] Deutsch, [4] Italian, [5] Russian, [6] Polish → 0 (English)",
       "Would you like to display the readme? [Y]es, [N]o → N (No)",
