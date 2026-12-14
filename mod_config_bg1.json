@@ -998,12 +998,12 @@
     },
     "Portraits_Portraits_Everywhere": {
       "setup_file": "setup-PPE.exe",
-      "inputs": ["Y", "N", "I"],
-      "description": "Portraits Portraits Everywhere (Isandir's CHARNAME Portraits only)",
+      "inputs": ["0", "Y", "I", "1", "I", "N", "2", "N", "N", "N"],
+      "description": "Portraits Portraits Everywhere",
       "active": "false",
-      "download_url": "https://github.com/smeagolheart/Portraits-Portraits-Everywhere/releases",
-      "version": "1.01",
-      "latest_update": "16-04-2018"
+      "download_url": "https://github.com/DaftHunk/Portraits-Portraits-Everywhere",
+      "version": "1.03",
+      "latest_update": "31-12-2025"
     }
   },
   "install_order": [

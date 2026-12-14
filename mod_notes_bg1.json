@@ -895,9 +895,16 @@
   },
   "Portraits_Portraits_Everywhere": {
     "input_notes": [
+      "Choose your language: [0] English, [1] Russian, [2] French, [3] Spanish → 0 (English)",
       "Would you like to display the components from [BG2 Companion Portraits]? [Y]es, [N]o → Y (Yes)",
-      "Install Component [Portraits Portraits Everywhere (PPE) - core component]? [I]nstall, or [N]ot Install or [Q]uit → N (Not Install)",
-      "Install Component [Isandir's CHARNAME Portraits]? [I]nstall, or [N]ot Install or [Q]uit → I (Install)"
+      "Install Component [Portraits Portraits Everywhere (PPE) - core component]? [I]nstall, or [N]ot Install or [Q]uit → I (Install)",
+      "Install Component [Category Portraits (Recommended)]? [N]o, [Q]uit or choose one: [1] Sequenced, [2] Random → 1 (Sequenced)",
+      "Install Component [Isandir's CHARNAME Portraits]? [I]nstall, or [N]ot Install or [Q]uit → I (Install)",
+      "Install Component [Change Imoen portraits]? [N]o, [Q]uit or choose one: [1] BG1 Portrait, [2] SOD Portrait, [3] BG2 Portrait → N (No)",
+      "Install Component [Change Viconia portraits]? [N]o, [Q]uit or choose one: [1] BG1 Portrait, [2] SOD Portrait, [3] BG2 Portrait → 2 (SOD Portrait)",
+      "Install Component [Change Jaheira portraits]? [N]o, [Q]uit or choose one: [1] BG1 Portrait, [2] BG2 Portrait → N (No)",
+      "Install Component [Change Minsc portraits]? [N]o, [Q]uit or choose one: [1] BG1 Portrait, [2] BG2 Portrait → N (No)",
+      "Install Component [Change Edwin portraits]? [N]o, [Q]uit or choose one: [1] BG1 Portrait, [2] BG2 Portrait → N (No)"
     ]
   }
 }
