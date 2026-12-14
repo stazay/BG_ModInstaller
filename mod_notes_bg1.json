@@ -281,7 +281,7 @@
       "Install Component [Town Medium (Shaman) Kit]? [I]nstall, [N]ot Install, [Q]uit → N (Not Install)"
     ]
   },
-  "Deratiseurs_Kitpack": {
+  "Derats_Unused_Kits_Pack": {
     "input_notes": [
       "Choose your language: [0] Francais, [1] English → 1 (English)",
       "What should be done with all components that are NOT YET installed? [I]nstall them, [S]kip them, [A]sk about each one → A (Ask about each one)",

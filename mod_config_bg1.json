@@ -349,14 +349,14 @@
       "version": "3.5",
       "latest_update": "12-01-2026"
     },
-    "Deratiseurs_Kitpack": {
+    "Derats_Unused_Kits_Pack": {
       "setup_file": "Setup-Derats_kits.exe",
       "inputs": ["1", "A", "N", "N", "N", "I", "Q"],
       "description": "Preacher of Flames Kit",
-      "active": "false",
+      "active": "true",
       "download_url": "https://github.com/Deratiseur/DUKP/releases",
-      "version": "18.6",
-      "latest_update": "30-08-2025"
+      "version": "19.0",
+      "latest_update": "03-10-2026"
     },
     "Warlock": {
       "setup_file": "Setup-Artisans_Warlock.exe",
@@ -1056,7 +1056,7 @@
     "Spiritwalker",
     "Stormcaller",
     "Will_Of_The_Wisps",
-    "Deratiseurs_Kitpack",
+    "Derats_Unused_Kits_Pack",
     "Warlock",
     "Bardic_Wonders",
     "Shadow_Magic",
